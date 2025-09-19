@@ -1,0 +1,339 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #758cb9;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: rgb(243, 191, 191);
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+body {
+  font-family: 'Roboto',Arial, sans-serif;
+  background: linear-gradient(90deg, rgb(217, 153, 153), rgb(158, 158, 234),rgb(250, 217, 156), rgb(199, 199, 145),rgb(154, 240, 154), rgb(195, 155, 224), rgb(205, 241, 247));
+}
+
+.App {
+  width: 500px;
+  margin: 20px auto;
+  text-align: center;
+}
+h1{
+  color:red;
+  font-family: 'Book Antiqua','Times New Roman';
+  font-style: italic;
+  font-size: 40px;
+}
+
+
+.todo-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.todo-form input {
+  flex: 1;
+  padding: 5px 10px;
+  background-color: #e7f0c6;
+
+}
+
+.todo-form button.add-btn {
+  padding: 5px 15px;
+}
+
+.todo-list {
+  height: 400px;          
+  overflow-y: auto;
+  padding: 0;
+  list-style: none;
+  border: 2px solid rgb(60, 136, 169);   
+}
+
+
+.todo-card {
+  background-color: rgb(218, 128, 95);
+  border-radius: 5px;
+  margin-bottom: 10px;
+  margin-right: 10px;
+  padding: 10px;
+  box-shadow: 0px 0px 3px rgba(99, 87, 87, 0.2);
+}
+
+
+
+.todo-card.completed .todo-display > div:first-child {
+  opacity: 0.6;
+  text-decoration: line-through;
+}
+
+
+.todo-card.completed .todo-buttons button {
+  opacity: 1;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.todo-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.btn {
+  padding: 5px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: #a5acad;
+}
+
+.complete-btn { background-color: #007bff; color: white; }
+.complete-btn:hover { background-color: #0069d9; }
+
+.update-btn { background-color: #ffc107; color: #333; }
+.update-btn:hover { background-color: #e0a800; }
+
+.delete-btn { background-color: #dc3545; color: white; }
+.delete-btn:hover { background-color: #c82333; }
+
+.save-btn { background-color: #28a745; color: white; }
+.save-btn:hover { background-color: #218838; }
+
+.cancel-btn { background-color: #6c757d; color: white; }
+.cancel-btn:hover { background-color: #5a6268; }
+
+.undo-btn { background-color: #88a0a4; color: rgb(199, 26, 26); margin-bottom: 10px; }
+.undo-btn:hover { background-color: #a6c0c4; }
+.app-logo {
+  width: 80px;
+  height: auto;
+  display: block;
+  margin: 0 auto 10px auto; 
+}
+
+.todo-list::-webkit-scrollbar {
+  width: 10px;
+}
+
+.todo-list::-webkit-scrollbar-track {
+  background: #6d83b0; 
+}
+
+.todo-list::-webkit-scrollbar-thumb {
+  background: #4da0c4; 
+  border-radius: 5px;
+}
+
+.todo-list::-webkit-scrollbar-thumb:hover {
+  background: #2b6777; 
+}
+
+
+.todo-list {
+  scrollbar-width: thin;
+  scrollbar-color: #3a55c5 #d6e2ac;
+}
+.todo-timestamp {
+  font-size: 0.8rem;
+  color: #a25c5c;
+  margin-top: 3px;
+ 
+  display: block;
+}
+.todo-heading {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-style: oblique;
+  font-size: 1.5rem;
+  color: #2106be;
+  
+}
+
+
+.todo-card strong{
+  font-style:italic;
+  font-family: 'Times New Roman', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size:20px ;
+}
+.todo-card p{
+  font-style: oblique;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 13px;
+} 
+.todo-card .todo-timestamp {
+  font-style: italic;
+  font-family: 'Book Antiqua','Times New Roman', Times, serif;
+  color:#3311e1;
+  font-size: 0.8rem;
+  
+}
+
+
+.todo-buttons button {
+  font-style: italic;
+  font-weight: bold;
+}
+button{
+  background-color: #b4c6c9;
+  font-family: 'Times New Roman', Times, serif;
+  font-style: italic;
+}
+.todo-input {
+  font-size: 16px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  padding: 10px;
+  margin: 5px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  width: 250px;
+}
+
+.todo-input:focus {
+  border-color: #4a90e2;
+  box-shadow: 0 0 5px #4a90e2;
+}
+
+.title-input {
+  font-weight: bold;
+  color: #4f4a4a;
+}
+
+.description-input {
+  font-style: italic;
+  color: #555;
+  font-size: 12px;
+}
+.todo-card.completed {
+  text-decoration: line-through;
+  color: gray;
+  opacity: 0.7;
+  
+}
+.filter-buttons {
+  margin: 10px 0;
+  display: flex;
+  gap: 10px; 
+  justify-content: center; 
+}
+.filter-buttons {
+  margin: 10px 0;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.filter-buttons button {
+  padding: 6px 14px;
+  border-radius: 8px;
+  border: none;
+  color: rgb(11, 161, 161);
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.filter-buttons button:hover {
+  transform: scale(1.05);
+}
+
+.filter-buttons .all-btn {
+  background-color: #2e28aa; 
+
+}
+
+.filter-buttons .active-btn {
+  background-color: #081861; 
+}
+
+.filter-buttons .completed-btn {
+  background-color: #007bff; 
+  
+}
+
+.filter-buttons .clear-btn {
+  background-color: #dc9199;
+}
+
+
+.task-counter {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-style: oblique;
+  font-size: 15px;                  
+  font-weight: bolder;                
+  color: #d3368c;                      
+  background-color: #6ee0e680;        
+  padding: 8px 12px;               
+  border-radius: 8px;               
+  display: inline-block;            
+  margin-bottom: 10px;              
+}
+
+
+.todo-form-box {
+  background: #f5f5f5; 
+  padding: 20px;
+  border-radius: 10px;
+  width: 400px;
+  margin: 20px auto;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.main-heading {
+  font-family: 'Arial', sans-serif;
+  font-size: 24px;
+  color: #1d1b1b;
+  margin-bottom: 15px;
+}
+
+.todo-form input {
+  display: block;
+  width: 90%;
+  padding: 10px;
+  margin: 10px auto;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.add-btn {
+  padding: 10px 20px;
+  border-radius: 5px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+}
+
+.add-btn:hover {
+  background-color: #0056b3;
+}
